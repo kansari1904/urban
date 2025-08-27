@@ -3,6 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { CiLocationOn } from "react-icons/ci";
 import { BsCalendarDate } from "react-icons/bs";
 import { IoIosSearch } from "react-icons/io";
+import { FaArrowRightArrowLeft } from "react-icons/fa6";
 
 export default function FlightForm() {
     const navigate = useNavigate();
@@ -48,7 +49,7 @@ export default function FlightForm() {
                     <div className="flex flex-wrap md:flex-nowrap md:space-x-4">
                         {/* From */}
                         <div className="flex flex-col flex-1 min-w-[150px]">
-                            <label className="text-sm text-gray-500 mb-1 ml-2">From</label>
+                            <label className="text-sm text-black mb-1 ml-2">From</label>
                             <div className="relative">
                                 <span className="absolute left-3 top-2.5 text-orange-500">
                                     <CiLocationOn />
@@ -62,10 +63,13 @@ export default function FlightForm() {
                                 />
                             </div>
                         </div>
+                        
+
+                        
 
                         {/* To */}
                         <div className="flex flex-col flex-1 min-w-[150px]">
-                            <label className="text-sm text-gray-500 mb-1 ml-2">To</label>
+                            <label className="text-sm text-black mb-1 ml-2">To</label>
                             <div className="relative">
                                 <span className="absolute left-3 top-2.5 text-orange-500">
                                     <CiLocationOn />
@@ -75,22 +79,23 @@ export default function FlightForm() {
                                     placeholder="Enter destination"
                                     value={destination}
                                     onChange={e => setDestination(e.target.value)}
+                                    required
                                     className="pl-10 pr-3 py-2 w-full border border-gray-200 rounded-lg focus:ring-2 focus:ring-orange-300 bg-gray-50"
                                 />
                             </div>
                         </div>
 
+
+
                         {/* Departure */}
                         <div className="flex flex-col flex-1 min-w-[140px]">
-                            <label className="text-sm text-gray-500 mb-1 ml-2">Departure</label>
+                            <label className="text-sm text-black mb-1 ml-2">Departure</label>
                             <div className="relative">
-                                <span className="absolute left-3 top-2.5 text-orange-500">
-                                    <BsCalendarDate />
-                                </span>
                                 <input
                                     type="date"
                                     value={departureDate}
                                     onChange={e => setDepartureDate(e.target.value)}
+                                    required
                                     className="placeholder-opacity-70 pl-10 pr-3 py-2 w-full border border-gray-200 rounded-lg focus:ring-2 focus:ring-orange-300 bg-gray-50"
                                 />
                             </div>
@@ -101,7 +106,7 @@ export default function FlightForm() {
                     <div className="flex flex-wrap md:flex-nowrap md:space-x-4">
                         {/* Adults */}
                         <div className="flex flex-col flex-1 min-w-[100px]">
-                            <label className="text-sm text-gray-500 mb-1 ml-2">Adults</label>
+                            <label className="text-sm text-black mb-1 ml-2">Adults</label>
                             <select
                                 value={adults}
                                 onChange={e => setAdults(Number(e.target.value))}
@@ -115,7 +120,7 @@ export default function FlightForm() {
 
                         {/* Children */}
                         <div className="flex flex-col flex-1 min-w-[100px]">
-                            <label className="text-sm text-gray-500 mb-1 ml-2">Children</label>
+                            <label className="text-sm text-black mb-1 ml-2">Children</label>
                             <select
                                 value={children}
                                 onChange={e => setChildren(Number(e.target.value))}
@@ -129,7 +134,7 @@ export default function FlightForm() {
 
                         {/* Infants */}
                         <div className="flex flex-col flex-1 min-w-[100px]">
-                            <label className="text-sm text-gray-500 mb-1 ml-2">Infants</label>
+                            <label className="text-sm text-black mb-1 ml-2">Infants</label>
                             <select
                                 value={infants}
                                 onChange={e => setInfants(Number(e.target.value))}
@@ -143,7 +148,7 @@ export default function FlightForm() {
 
                         {/* Class */}
                         <div className="flex flex-col flex-1 min-w-[150px]">
-                            <label className="text-sm text-gray-500 mb-1 ml-2">Class</label>
+                            <label className="text-sm text-black mb-1 ml-2">Class</label>
                             <select
                                 value={bookingClass}
                                 onChange={e => setBookingClass(e.target.value)}
@@ -162,7 +167,7 @@ export default function FlightForm() {
                 <div className="flex items-center justify-center ml-4 mt-15">
                     <button
                         type="submit"
-                        className="bg-orange-500 hover:bg-orange-600 text-white font-semibold flex items-center px-8 py-3 rounded-lg shadow transition-all duration-150 min-w-[120px] border-none"
+                        className="bg-blue-600 hover:bg-blue-900 text-white font-semibold flex items-center px-8 py-3 rounded-lg shadow transition-all duration-150 min-w-[120px] border-none"
                     >
                         <span className="mr-2">
                             <IoIosSearch />
@@ -173,7 +178,7 @@ export default function FlightForm() {
             </form>
 
             {/* Special Fares */}
-            <div className="flex items-center space-x-4 text-xs text-gray-500 mt-1">
+            <div className="flex items-center space-x-4 text-xs text-black mt-1">
                 <span className="font-medium mr-2">Special Fares (Coming Soon):</span>
                 <label className="flex items-center space-x-1">
                     <input type="checkbox" disabled className="rounded border-gray-300" />

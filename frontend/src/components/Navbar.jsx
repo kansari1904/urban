@@ -7,6 +7,7 @@ const Navbar = () => (
         {/* Logo */}
         <div className="flex items-center">
             <img src={logo} alt="logo" className='w-28 sm:w-32' />
+            
         </div>
         {/* Center nav */}
         <ul className="flex space-x-8 font-semibold text-lg text-white">
